@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c8chb8xr8wjyv"
+path="res://.godot/imported/Deer_costume_323.obj-ec296b97d1a8c2264a38b90fb722ec2c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Deer_costume_323.obj-ec296b97d1a8c2264a38b90fb722ec2c.mesh"]
+
+source_file="res://assets/meshes/characters/Deer_costume_323.obj"
+dest_files=["res://.godot/imported/Deer_costume_323.obj-ec296b97d1a8c2264a38b90fb722ec2c.mesh", "res://.godot/imported/Deer_costume_323.obj-ec296b97d1a8c2264a38b90fb722ec2c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

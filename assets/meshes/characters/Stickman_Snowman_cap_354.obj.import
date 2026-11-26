@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d3ea0i25sfah4"
+path="res://.godot/imported/Stickman_Snowman_cap_354.obj-7e5b3e5ea7c2e1370b7c1277e47da71d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Stickman_Snowman_cap_354.obj-7e5b3e5ea7c2e1370b7c1277e47da71d.mesh"]
+
+source_file="res://assets/meshes/characters/Stickman_Snowman_cap_354.obj"
+dest_files=["res://.godot/imported/Stickman_Snowman_cap_354.obj-7e5b3e5ea7c2e1370b7c1277e47da71d.mesh", "res://.godot/imported/Stickman_Snowman_cap_354.obj-7e5b3e5ea7c2e1370b7c1277e47da71d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

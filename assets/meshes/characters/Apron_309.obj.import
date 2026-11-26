@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bp2nehigk87vt"
+path="res://.godot/imported/Apron_309.obj-d0cf754710a190923e7385d2a55f18ff.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Apron_309.obj-d0cf754710a190923e7385d2a55f18ff.mesh"]
+
+source_file="res://assets/meshes/characters/Apron_309.obj"
+dest_files=["res://.godot/imported/Apron_309.obj-d0cf754710a190923e7385d2a55f18ff.mesh", "res://.godot/imported/Apron_309.obj-d0cf754710a190923e7385d2a55f18ff.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

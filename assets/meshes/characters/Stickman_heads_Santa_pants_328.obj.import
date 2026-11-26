@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bbfcuib6dkc1l"
+path="res://.godot/imported/Stickman_heads_Santa_pants_328.obj-9dfb82e70445caec7b8d9f661e9db7cb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Stickman_heads_Santa_pants_328.obj-9dfb82e70445caec7b8d9f661e9db7cb.mesh"]
+
+source_file="res://assets/meshes/characters/Stickman_heads_Santa_pants_328.obj"
+dest_files=["res://.godot/imported/Stickman_heads_Santa_pants_328.obj-9dfb82e70445caec7b8d9f661e9db7cb.mesh", "res://.godot/imported/Stickman_heads_Santa_pants_328.obj-9dfb82e70445caec7b8d9f661e9db7cb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

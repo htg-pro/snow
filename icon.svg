@@ -1,0 +1,9 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="24" fill="#9ec9ee"/>
+  <circle cx="64" cy="74" r="30" fill="#ffffff"/>
+  <circle cx="52" cy="70" r="6" fill="#2b3a55"/>
+  <circle cx="76" cy="70" r="6" fill="#2b3a55"/>
+  <path d="M46 88 q18 12 36 0" stroke="#2b3a55" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <rect x="18" y="96" width="92" height="14" rx="7" fill="#5b8fc7"/>
+  <text x="64" y="36" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#2b3a55" text-anchor="middle">SNOW</text>
+</svg>

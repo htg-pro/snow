@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c3xmyxfij2y1u"
+path="res://.godot/imported/ski_r.obj-e4fe7d0b3c067c7920be5ce48e41b9db.mesh"
+
+[deps]
+
+files=["res://.godot/imported/ski_r.obj-e4fe7d0b3c067c7920be5ce48e41b9db.mesh"]
+
+source_file="res://assets/meshes/props/ski_r.obj"
+dest_files=["res://.godot/imported/ski_r.obj-e4fe7d0b3c067c7920be5ce48e41b9db.mesh", "res://.godot/imported/ski_r.obj-e4fe7d0b3c067c7920be5ce48e41b9db.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

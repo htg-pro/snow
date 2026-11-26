@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c8ifkykdh6lcy"
+path="res://.godot/imported/Stickman_New_Year_Elf_boots_330.obj-ef15c00be3f39c4444391eb1f19deab2.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Stickman_New_Year_Elf_boots_330.obj-ef15c00be3f39c4444391eb1f19deab2.mesh"]
+
+source_file="res://assets/meshes/characters/Stickman_New_Year_Elf_boots_330.obj"
+dest_files=["res://.godot/imported/Stickman_New_Year_Elf_boots_330.obj-ef15c00be3f39c4444391eb1f19deab2.mesh", "res://.godot/imported/Stickman_New_Year_Elf_boots_330.obj-ef15c00be3f39c4444391eb1f19deab2.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
